@@ -1,0 +1,16 @@
+{
+  "segments": ["status", "git", "rpc"],
+  "separator": " ",
+  "status": {
+    "ok": "ok",
+    "fail": "fail"
+  },
+  "git": {
+    "show_dirty": true,
+    "max_branch_length": 28
+  },
+  "rpc": {
+    "env_var": "RPC_ENDPOINT",
+    "label": "rpc"
+  }
+}
